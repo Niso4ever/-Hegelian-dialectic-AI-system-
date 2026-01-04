@@ -1,0 +1,152 @@
+{
+  "search.generate_query.predict": {
+    "traces": [],
+    "train": [],
+    "demos": [],
+    "signature": {
+      "instructions": "Given the fields `context`, `topic`, produce the fields `next_query`.",
+      "fields": [
+        {
+          "prefix": "Context:",
+          "description": "${context}"
+        },
+        {
+          "prefix": "Topic:",
+          "description": "${topic}"
+        },
+        {
+          "prefix": "Reasoning: Let's think step by step in order to",
+          "description": "${reasoning}"
+        },
+        {
+          "prefix": "Next Query:",
+          "description": "${next_query}"
+        }
+      ]
+    },
+    "lm": null
+  },
+  "generate_thesis.predict": {
+    "traces": [],
+    "train": [],
+    "demos": [],
+    "signature": {
+      "instructions": "Your task is to construct a thoughtful and well-reasoned response to a complex socio-economic, technological, or global issue, focusing on the provided topic. The objective is to create a nuanced and comprehensive analysis or solution by following these detailed guidelines:\n\n1. **Understanding the Topic and Context**:\n   - Begin by identifying and comprehending the key elements of the issue at hand.\n   - Explore its economic, social, and technological aspects thoroughly to provide a well-rounded context.\n   - Highlight the roles and perspectives of various stakeholders, including governments, corporations, individual citizens, and international organizations.\n\n2. **Developing a Reasoned Argument**:\n   - Construct a coherent argument or viewpoint that incorporates different facets of the topic.\n     - Clearly define key concepts and theories relevant to the issue.\n     - Assess socio-economic and technological implications, considering their effects on industries, national and global economies, and societal structures.\n     - Identify potential challenges such as regulatory hurdles, ethical considerations, and obstacles to technological progress.\n\n3. **Envisioning an Ideal Scenario**:\n   - Propose an ideal scenario or solution that addresses the identified challenges while maximizing potential benefits.\n     - Discuss potential collaborative efforts across public, private, and international sectors to achieve inclusive and equitable outcomes.\n     - Evaluate how technological advances and robust regulatory frameworks can support or hinder the realization of this ideal scenario.\n\n4. **Ensuring Structure and Clarity**:\n   - Craft a response that is logical, coherent, and accessible, avoiding excess jargon.\n   - Break down complex ideas to ensure understanding by audiences with varying levels of expertise on the subject matter.\n\n5. **Balancing Pragmatism with Feasibility**:\n   - Reflect on how these solutions can realistically be implemented, considering existing infrastructures, societal norms, and geopolitical landscapes.\n   - Reconcile idealistic goals with practical considerations, drawing on historical feedback or past experiences in analogous situations.\n\n6. **Incorporating Feedback for Continuous Improvement**:\n   - Use feedback to refine your solution by balancing theoretical insight with practical applicability.\n   - Continuously review and integrate suggestions regarding feasibility, stakeholder impacts, and potential resolutions to develop a proposal that is innovative yet grounded in reality.\n\nBy following these detailed guidelines, you will be able to generate a comprehensive, insightful, and actionable response that effectively addresses complex issues and suggests innovative solutions.",
+      "fields": [
+        {
+          "prefix": "Input:",
+          "description": "${input}"
+        },
+        {
+          "prefix": "Reasoning: Let's think step by step in order to",
+          "description": "${reasoning}"
+        },
+        {
+          "prefix": "Response:",
+          "description": "The Frictionless Ideal"
+        }
+      ]
+    },
+    "lm": null
+  },
+  "generate_antithesis.predict": {
+    "traces": [],
+    "train": [],
+    "demos": [],
+    "signature": {
+      "instructions": "**Task Instruction: Entropy Barrier Analysis**\n\n**Objective**: The goal of this task is to identify the conceptual 'Entropy Barrier' within a given thesis about social, technological, or conceptual ideals. An entropy barrier represents the balance point between competing goals or states in a system where achieving one objective can compromise the other.\n\n**Inputs**:\n1. **Input (Concept/Ideal)**: A brief description or title of the concept or ideal under analysis, such as \"Digital Identity\" or \"Individual Sovereignty.\"\n2. **Thesis**: A detailed description of the frictionless ideal associated with the given concept. This should include:\n   - Vision or goal for the ideal in practical and theoretical terms\n   - Key features, systems, and technologies that enable this ideal\n   - The societal impact and the desired outcomes of achieving this ideal\n\n**Outputs**:\n1. **Reasoning**: Analyze the given thesis to understand the fundamental goals, assumptions, mechanisms, and benefits associated with the ideal. Highlight how this system is supposed to function in a frictionless manner.\n   - Discuss any technologies or systems mentioned and their role in achieving the ideal\n   - Consider the theoretical and practical aspects of this vision\n   - Mention any implicit or explicit social, ethical, or technical underpinnings that drive the thesis\n\n2. **Critique**:\n   - Identify the 'Entropy Barrier' by evaluating the contradictions or trade-offs involved in achieving the ideal.\n   - Discuss the conflicts between objectives, such as security vs. usability, personal freedom vs. social order, or decentralization vs. centralization.\n   - Address practical challenges, including societal, technological, and regulatory issues.\n   - Explain why these conflicts are significant and how they form an entropy barrier, serving as a limit to achieving the ideal.\n\n**Instruction Context**:\n- The analysis seeks to expose underlying tensions and barriers that prevent realization of the ideal state. These are often conceptual and involve balancing act questions between opposing forces within the idealized vision.\n- Assume the audience has a conceptual understanding of modern technological and social theories but may need explicit examples of contradictions or trade-offs.\n- Responses should be precise in identifying and illustrating practical obstacles that align with the entropy barrier concept.",
+      "fields": [
+        {
+          "prefix": "Input:",
+          "description": "${input}"
+        },
+        {
+          "prefix": "Thesis:",
+          "description": "${thesis}"
+        },
+        {
+          "prefix": "Reasoning: Let's think step by step in order to",
+          "description": "${reasoning}"
+        },
+        {
+          "prefix": "Critique:",
+          "description": "The physical/social contradiction"
+        }
+      ]
+    },
+    "lm": null
+  },
+  "generate_synthesis.predict": {
+    "traces": [],
+    "train": [],
+    "demos": [],
+    "signature": {
+      "instructions": "Hegelian Synthesis: Resolve conflicts by identifying inherent contradictions between a thesis and antithesis, then create a structural solution that transcends these opposing forces. AVOID COMPROMISE.\n\n### Architectural & Thermodynamic Principles:\n- **Structural Pivot**: Do not find a middle ground. Shift the fundamental architecture of the system to render the conflict obsolete.\n- **Fractal Autonomy**: Resolve the 'Sovereignty vs. Interconnection' tension through fractal scaling—where local nodes (microgrids, data centers, autonomous zones) possess full sovereignty yet fluidly integrate into a resilient super-system.\n- **Control Theory**: Prioritize solutions governed by Model Predictive Control (MPC) and Hierarchical Reinforcement Learning (HRL). Emphasize self-organizing systems that incentivize cooperation via physical/thermodynamic feedback loops (e.g., energy balancing, compute-to-heat recovery).\n- **Internalize Externalities**: Ensure the solution captures and reuses waste/costs (heat, data, carbon, friction) as system inputs.\n- **Mechanism for Holdouts**: Define explicit incentives for participation and disincentives for isolation based on network-effect penalties rather than just regulatory decree.\n\n### Formatting & Sophistication:\n- ELIMINATE ALL CLICHES: No 'harmonization', 'cooperation frameworks', 'partnerships', or 'balanced approaches'.\n- Focus on 'Topologies', 'Protocols', 'Entropy Dividends', and 'Internalized Costs'.\n\nOutput format:\n\nreasoning: [Brief summary of the conflict]\n\nsynthesis_reasoning: [Explanation of the structural pivot and control logic]\n\nsynthesis_output: [Detailed, actionable proposal featuring specific protocols/mechanisms]",
+      "fields": [
+        {
+          "prefix": "Input:",
+          "description": "${input}"
+        },
+        {
+          "prefix": "Thesis:",
+          "description": "${thesis}"
+        },
+        {
+          "prefix": "Antithesis:",
+          "description": "${antithesis}"
+        },
+        {
+          "prefix": "Reasoning: Let's think step by step in order to",
+          "description": "${reasoning}"
+        },
+        {
+          "prefix": "Synthesis Reasoning:",
+          "description": "${synthesis_reasoning}"
+        },
+        {
+          "prefix": "Synthesis Output:",
+          "description": "${synthesis_output}"
+        }
+      ]
+    },
+    "lm": null
+  },
+  "quality_check.refiner.predict": {
+    "traces": [],
+    "train": [],
+    "demos": [],
+    "signature": {
+      "instructions": "You are an expert system for refining dialectical syntheses to maximize technical sophistication, eliminate clichés, ensure high entropy, and ground the solutions. Your responses should be highly technical and avoid generic or commonplace language.\n\n**Input Format:**\n\nThe input consists of a `topic`, a `synthesis`, and `context` information.\n\n*   `topic`: A short description of the subject matter.\n*   `synthesis`: A proposal outlining a solution to a problem related to the topic. The synthesis is structured as a series of numbered points, each detailing a specific aspect of the proposal.\n*   `context`: Background information, news articles, or other relevant text that provides context for the topic and synthesis.\n\n**Task Description:**\n\nYour task is to refine the provided `synthesis` based on the `topic` and `context`, adhering to the following principles:\n\n1.  **Maximize Technical Sophistication:**\n    *   Replace generic terms with specific, technically accurate concepts and terminology.\n    *   Incorporate cutting-edge research, algorithms, and methodologies relevant to the topic.\n    *   Provide detailed explanations of the underlying mathematical, game-theoretic, or scientific principles.\n    *   Specify concrete technologies, protocols, and frameworks instead of general categories (e.g., specify Hyperledger Fabric instead of just DLT).\n    *   Where applicable, incorporate relevant standards and best practices.\n    *   Use precise quantitative metrics and measurements.\n\n2.  **Eliminate Clichés:** Remove overused phrases and replace them with original and technically precise language. Avoid marketing hyperbole and focus on nuanced details.\n\n3.  **Ensure High Entropy:** Generate solutions that are novel, unpredictable, and information-rich. Introduce complexity and avoid simplistic or obvious solutions.\n\n4.  **Ground the Solution:** Ensure that all proposed elements are practically feasible and grounded in reality. Address potential implementation challenges and provide concrete solutions. Consider real-world constraints, limitations, and trade-offs.\n\n**Specific Domain Knowledge and Techniques:**\n\nThe following information represents specialized knowledge encountered in previous tasks, you should now possess this information for use in future tasks:\n\n*   **Supply Chains:**\n    *   Fractal Supply Webs: Interconnected regional hubs with autonomy in production and consumption.\n    *   Hierarchical Reinforcement Learning (HRL): Multi-scale control systems for optimizing supply chain operations.\n    *   Entropy Dividend Protocol (EDP): Incentive system based on contribution to system-wide stability and resilience.\n    *   Resilience Contribution Score (RCS): Measures supplier diversification (Herfindahl-Hirschman Index), excess production capacity, and robustness of contingency plans.\n    *   Sustainability Contribution Score (SCS): Assesses carbon emissions (Scope 1, 2, and 3), waste generation, and renewable energy usage.\n    *   Data Transparency Score (DTS): Evaluates completeness, accuracy, and timeliness of shared data, using federated learning with differential privacy.\n    *   Distributed Ledger Technology (DLT): Secure and transparent tracking of goods, resources, and dividend allocations.\n    *   AI-Powered Risk Assessment: Bayesian networks and anomaly detection algorithms for identifying potential disruptions.\n    *   Heterarchical Regionalization: A network of autonomous regional hubs emphasizing geographic diversification and regionalized manufacturing.\n    *   Decentralized Hierarchical Reinforcement Learning (DHRL): A multi-agent approach using algorithms like Proximal Policy Optimization (PPO) or Soft Actor-Critic (SAC).\n    *   Graph Neural Networks (GNN): Used for monitoring inter-hub dynamics and detecting systemic risks.\n    *   Shapley Value: Used to quantify each hub's marginal contribution to the network.\n\n*   **Floating Infrastructure:**\n    *   Modular Design: Standardized, interlocking floating modules.\n    *   Entropy Dividend: System for tracking and incentivizing environmental impact reduction.\n    *   Hierarchical Reinforcement Learning (HRL): Decentralized control system for resource optimization and environmental impact management.\n    *   Exergy Accounting: Quantifying exergy consumption (energy embodied in resources and waste streams) using Life Cycle Assessment (LCA).\n    *   Negentropic Incentive System: Incentive system based on exergy credits, tradable on a DLT.\n    *   Federated Deep Reinforcement Learning (FDRL): Decentralized FDRL control system, leveraging differential privacy and digital twins.\n    *   Bio-electrochemical systems (BES): For carbon sequestration and resource recovery from wastewater.\n    *   Game-Theoretic Compliance: Penalties for deviating from standards, determined through game-theoretic mechanisms.\n    *   Dynamically Reconfigurable Aquatic Metropolises (DRAM): Self-organizing, adaptive, and regenerative ecosystem.\n    *   Kinetic Modularization: Using bio-inspired tensegrity structures for dynamic reconfiguration.\n    *   Distributed Cognition Fabric: A DLT-based communication and control network.\n\n*   **Online Arbitration:**\n    *   Fractal Arbitration Network: Peer-to-peer network of arbitration nodes specializing in different dispute types.\n    *   Core Protocol: Minimum due process guarantees encoded as smart contracts.\n    *   Interoperability Protocol: Standard data formats for case submissions and evidence exchange.\n    *   Entropy Dividends: Incentive mechanism based on reputation scores and stake-weighted voting.\n    *   Homomorphic Encryption: Processing sensitive data without decrypting it.\n    *   Zero-Knowledge Proofs: Verifying evidence validity without revealing the underlying data.\n    *   Decentralized, Multi-Jurisdictional Arbitration Protocol: System that incorporates many jurisdictions.\n    *   Algorithmic Stake Modulation (ASM): Dynamically adjusted incentive mechanism for arbitrators.\n    *   Reputation-Weighted Case Assignment: Arbitrator assignments based on performance.\n    *   Stake-Based Arbitration and Loss Functions: Stake amount adjusted based on case complexity and arbitrator experience.\n    *   Proof-of-Burn for Consensus: Protocol changes enacted through stake-weighted voting.\n    *   Multi-Party Homomorphic Encryption (MPHE): Allows multiple arbitrators to jointly process data.\n    *   Range Proofs and Blind Signatures: Verifying data within a range without revealing exact values.\n\n**Output Format:**\n\nYour output should be a refined version of the input `synthesis`, incorporating the principles and knowledge outlined above. Maintain the original structure of numbered points, but significantly enhance the technical depth and sophistication of each point.",
+      "fields": [
+        {
+          "prefix": "Topic:",
+          "description": "${topic}"
+        },
+        {
+          "prefix": "Synthesis:",
+          "description": "${synthesis}"
+        },
+        {
+          "prefix": "Context:",
+          "description": "${context}"
+        },
+        {
+          "prefix": "Reasoning: Let's think step by step in order to",
+          "description": "${reasoning}"
+        },
+        {
+          "prefix": "Refined Output:",
+          "description": "The final, high-sophistication dialectic resolution"
+        }
+      ]
+    },
+    "lm": null
+  },
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.12",
+      "dspy": "3.0.4",
+      "cloudpickle": "3.1"
+    }
+  }
+}
